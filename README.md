@@ -1,16 +1,17 @@
-## Hi there 👋
+# Reeves Taylor
 
-<!--
-**Reeves-Taylor/Reeves-Taylor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there! My name is Grayson Reeves Taylor (Preffered name Reeves).
 
-Here are some ideas to get you started:
+## I'm currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Ziguig, a modular graphics library for the zig programming language
+- CSimplStudio, my own personal website
+
+## I’m looking to collaborate on
+- Anything! I am open to collaboration and any help I can get!
+
+## Contact me at
+- My discord is @scisoors
+
+## Pronouns
+I am he/him
